@@ -1,6 +1,3 @@
-1 Instalação
-============
-
 <img
   width="80%"
   src="https://github.com/IsraelJorge/ubuntu-server/blob/main/assets/ubunto-server.jpg"
